@@ -1,0 +1,13 @@
+
+Course-Enroll Hub App:
+
+Course-Enroll Hub is a user-friendly iOS application designed for efficient student class registration. The app employs Swift for seamless functionality and prioritizes security through a robust authentication system. Its straightforward interface includes modules for Classes, Courses, Calendar, and Cart, allowing students to easily navigate and register for classes. The app's simplicity is complemented by detailed class views, including sections, professors, and timings. 
+
+With a focus on performance optimization and adherence to best practices, Course-Enroll Hub aims to provide a secure and swift class registration experience for students, enhancing their academic journey.
+
+Roles& Responsibilities:
+Agraja Gottipati			-	Deployment and DB Management Expert
+Varshitha Nalluri			-	Module Designer and Documentation Specialist
+Teja Kumar Muppala	            	-	UI/UX Design Lead
+Khalida Parveen    			-	Quality Assurance and Testing Specialist
+
