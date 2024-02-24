@@ -39,4 +39,13 @@ Disabled 'let go' and 'create an account' buttons initially.<br/>
 
 Khalida Parveen: <br/>
 
+Commit-1:
+Added image view and Home Screen UI elements
+
+Commit-2:
+Added new segue to navigate from signup screen to login screen
+
+Commit-3:
+Modified ‘create an AccountVC to override “goTo” segue with “jumpTo “
+
 
