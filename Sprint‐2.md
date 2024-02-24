@@ -1,5 +1,5 @@
 This week we have finalized the project and started building UI Prototypes. Need to build database for the login page and for the project for the upcoming couple of weeks.
-
+![Image 1](./images/pic1.jpeg)
 ![Image 2](./images/pic2.jpeg)
 ![Image 3](./images/pic3.jpeg)
 ![Image 4](./images/pic4.jpeg)
