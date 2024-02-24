@@ -23,6 +23,7 @@ Commit-3:
 Defined functionalities and segue identifiers to navigate among login/signup screens and home screen.<br/>
 
 Varshitha Nalluri:<br/>
+
 Commit-1:
 Created loginVC and Added connections to login page.
 
@@ -35,7 +36,7 @@ Implemented functionality for create account and login methods.
 Commit-4:
 Disabled 'let go' and 'create an account' buttons initially.<br/>
 
-Teja Kumar Muppala - UI/UX Design Lead
-Khalida Parveen - Quality Assurance and Testing Specialist
+
+Khalida Parveen: <br/>
 
 
