@@ -17,12 +17,24 @@ Commit-1:
 Added firebase authentication packages to working directory.
 
 Commit-2:
-Created a home and added segue among home page and signup/signin screens
+Created a home and added segue among home page and signup/signin screens.
 
 Commit-3:
 Defined functionalities and segue identifiers to navigate among login/signup screens and home screen.<br/>
 
-Varshitha Nalluri - Module Designer and Documentation Specialist
+Varshitha Nalluri:<br/>
+Commit-1:
+Created loginVC and Added connections to login page.
+
+Commit-2:
+Created createAccountVC class and added connections and outlets.
+
+Commit-3:
+Implemented functionality for create account and login methods.
+
+Commit-4:
+Disabled 'let go' and 'create an account' buttons initially.<br/>
+
 Teja Kumar Muppala - UI/UX Design Lead
 Khalida Parveen - Quality Assurance and Testing Specialist
 
