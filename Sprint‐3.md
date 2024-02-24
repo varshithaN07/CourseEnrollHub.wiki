@@ -9,9 +9,19 @@ Commit-2:
 Added text fields Email and Password for login and Create Account screens.
 
 Commit-3:
-Added background colors for all 3 UI Screens, <br/>
+Added background colors for all 3 UI Screens. <br/>
 
 Agraja Gottipati:<br/>
+
+Commit-1:
+Added firebase authentication packages to working directory.
+
+Commit-2:
+Created a home and added segue among home page and signup/signin screens
+
+Commit-3:
+Defined functionalities and segue identifiers to navigate among login/signup screens and home screen.<br/>
+
 Varshitha Nalluri - Module Designer and Documentation Specialist
 Teja Kumar Muppala - UI/UX Design Lead
 Khalida Parveen - Quality Assurance and Testing Specialist
