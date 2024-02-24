@@ -1,6 +1,6 @@
 In this Sprint we have contributed some useful commits to the project regarding login page:-
 
-Teja Kumar Muppala:
+Teja Kumar Muppala:<br/>
 Commit-1:
 Created 3 UI Screens and implemented navigation among them.
 
