@@ -40,11 +40,10 @@ added image views in story board and created outlets in createAccountVC and Logi
 
 Khalida Parveen: <br/>
 
-Commit-1:
+Commit-1:Add files via upload
 
 
-Commit-2:
-Updated ReadMe
+Commit-2:Updated ReadMe
 
 Commit-3:
 
