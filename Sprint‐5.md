@@ -1,4 +1,4 @@
-**Sprint 05**
+
 In this Sprint we have contributed some useful commits to the project regarding forgot password and Courses page:-
 
 Teja Kumar Muppala:<br/>
